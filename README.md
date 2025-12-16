@@ -27,6 +27,10 @@ A static website for Kilangi Jewellery, showcasing timeless gold and silver jewe
 
 No additional dependencies or build steps are required.
 
+## Deployment
+
+The website is deployed on Vercel. You can view the live version at: [https://kilangi-landing-page.vercel.app/](https://kilangi-landing-page.vercel.app/)
+
 ## Project Structure
 
 ```
